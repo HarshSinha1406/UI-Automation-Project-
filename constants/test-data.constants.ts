@@ -1,0 +1,50 @@
+export const TestData = {
+  footerForm: {
+    email: 'test.user@example.com',
+    firstName: 'Test',
+    lastName: 'User',
+  },
+  searchKeyword: 'Private Wealth',
+} as const;
+
+export const ScreenshotLabels = {
+  body: {
+    tc001Loaded: 'TC_BODY_001_after_homepage_load',
+    tc001Scrolled: 'TC_BODY_001_after_scroll_to_learn_more',
+    tc001Navigated: 'TC_BODY_001_after_navigation_the_firm',
+    tc002Loaded: 'TC_BODY_002_after_homepage_load',
+    tc002Scrolled: 'TC_BODY_002_after_scroll_to_featured_story',
+    tc002Navigated: 'TC_BODY_002_after_navigation_featured_story',
+    tc003Loaded: 'TC_BODY_003_after_homepage_load',
+    tc003Scrolled: 'TC_BODY_003_after_scroll_to_private_wealth',
+    tc003Navigated: 'TC_BODY_003_after_navigation_breit',
+  },
+  footer: {
+    tc001Scrolled: 'TC_FTR_001_after_scroll_to_footer',
+    tc001Submitted: 'TC_FTR_001_after_empty_submit',
+    tc001EmailValidated: 'TC_FTR_001_after_email_validation',
+    tc001FirstNameValidated: 'TC_FTR_001_after_first_name_validation',
+    tc001LastNameValidated: 'TC_FTR_001_after_last_name_validation',
+    tc002Scrolled: 'TC_FTR_002_after_scroll_to_footer',
+    tc002RequiredFilled: 'TC_FTR_002_after_fill_required_fields',
+    tc002CountrySubmitted: 'TC_FTR_002_after_country_submit',
+    tc002CountryValidated: 'TC_FTR_002_after_country_validation',
+    tc002CountrySelectedPrefix: 'TC_FTR_002_after_country_selected',
+    tc002CheckboxSubmitted: 'TC_FTR_002_after_checkbox_submit',
+    tc002CheckboxValidated: 'TC_FTR_002_after_checkbox_validation',
+    tc002CheckboxChecked: 'TC_FTR_002_after_checkbox_checked',
+    tc003Scrolled: 'TC_FTR_003_after_scroll_to_footer',
+    tc003BrandValidated: 'TC_FTR_003_after_brand_validation',
+    tc003PrivacyValidated: 'TC_FTR_003_after_privacy_link_validation',
+    tc003LegalValidated: 'TC_FTR_003_after_legal_link_validation',
+    tc003ContactValidated: 'TC_FTR_003_after_contact_link_validation',
+  },
+  header: {
+    tc001BeforeClick: 'TC_HDR_001_before_click_logo',
+    tc001AfterNav: 'TC_HDR_001_after_navigation_logo',
+    tc002BeforeClick: 'TC_HDR_002_before_click_menu',
+    tc002AfterNav: 'TC_HDR_002_after_navigation_the_firm',
+    tc003BeforeClick: 'TC_HDR_003_before_click_search',
+    tc003AfterNav: 'TC_HDR_003_after_navigation_search_results',
+  },
+} as const;

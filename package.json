@@ -1,0 +1,21 @@
+{
+  "name": "ui-automation-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright TypeScript UI automation framework for Blackstone",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "playwright": "^1.61.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^26.1.0",
+    "dotenv": "^16.6.1",
+    "typescript": "^5.9.2"
+  }
+}
